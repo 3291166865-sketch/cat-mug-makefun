@@ -10,3 +10,10 @@ text inside `main.py`, so the repository is plain text and the program needs
 no network and no dependencies.
 
 Run it with: `python3 main.py`
+
+## Badges
+
+![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
+Badges: make.fun entry, MIT license.
