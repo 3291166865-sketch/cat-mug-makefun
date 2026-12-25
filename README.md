@@ -13,7 +13,8 @@ Run it with: `python3 main.py`
 
 ## Badges
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/3291166865-sketch/cat-mug-makefun/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/3291166865-sketch/cat-mug-makefun/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
-Badges: make.fun entry, MIT license.
+Entry for the make.fun bounty: https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
